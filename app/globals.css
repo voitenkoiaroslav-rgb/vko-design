@@ -890,3 +890,13 @@ nex-page footer,
 .nex-page .site-footer > a:last-child {
   color: #ffffff !important;
 }
+/* NexBank — чёрный логотип и кнопка CV */
+.nex-page header .wordmark,
+.nex-page header .wordmark span {
+  color: #000000 !important;
+}
+
+.nex-page header a:last-child {
+  color: #000000 !important;
+  border-color: #000000 !important;
+}
